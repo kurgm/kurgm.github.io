@@ -23,14 +23,14 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@parcel/transformer-pug": "^2.16.4",
-    "@prettier/plugin-pug": "^3.4.2",
-    "eslint": "^10.0.2",
-    "eslint-config-prettier": "^10.1.8",
+    "@prettier/plugin-pug": "^3.6.0",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.2.0",
     "parcel": "^2.16.4",
-    "parcel-namer-rewrite": "^2.10.3-rc.5",
-    "prettier": "3.8.1",
-    "typescript": "^5.9.3",
-    "typescript-eslint": "^8.56.1"
+    "parcel-namer-rewrite": "^2.16.4",
+    "prettier": "3.10.2",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.75.0"
   },
   "parcel-namer-rewrite": {
     "rules": {
